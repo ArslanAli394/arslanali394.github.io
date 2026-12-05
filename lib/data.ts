@@ -1,19 +1,20 @@
 import {
   Globe,
   ShoppingCart,
-  Cloud,
-  Search,
-  Wrench,
+  Server,
   Code,
+  Database,
+  Megaphone,
+  Wrench,
   type LucideIcon,
 } from "lucide-react";
 
 // ─── Contact Info ───────────────────────────────────────────
 export const siteConfig = {
   name: "Arslan Ali",
-  title: "Arslan Ali — Web Developer & Cloud Engineer",
+  title: "Arslan Ali — DevOps & Cloud Engineer | Web & Software Developer",
   description:
-    "I help businesses build & grow their online presence. From stunning websites to e-commerce stores and cloud hosting — I turn your ideas into powerful digital experiences.",
+    "DevOps & cloud infrastructure, website design & development, custom software and ERP systems for business — 5+ years of experience turning ideas into reliable, scalable digital products.",
   url: "https://arslanali394.github.io",
   email: "arslanmushtaq674@gmail.com",
   whatsapp: "923224300483",
@@ -34,13 +35,13 @@ export const navLinks = [
 
 // ─── Hero ───────────────────────────────────────────────────
 export const hero = {
-  headline: "I Help Businesses Build & Grow Their Online Presence",
+  headline: "I Help Businesses Build, Deploy & Scale Online",
   subheadline:
-    "From stunning websites to e-commerce stores and cloud hosting — I turn your ideas into powerful digital experiences.",
+    "DevOps & cloud infrastructure, websites, custom software and ERP systems — plus a team that manages Shopify stores, social media and ad campaigns — with 5+ years of experience turning your ideas into reliable digital products that grow your business.",
   stats: [
     { value: "50+", label: "Projects Delivered" },
     { value: "5-Star", label: "Rated on Fiverr" },
-    { value: "4+", label: "Years Experience" },
+    { value: "5+", label: "Years Experience" },
   ],
 };
 
@@ -53,10 +54,28 @@ export interface Service {
 
 export const services: Service[] = [
   {
+    icon: Server,
+    title: "DevOps & Cloud Infrastructure",
+    description:
+      "AWS & Azure cloud infrastructure, Docker/ECS, Terraform, CI/CD pipelines and monitoring — reliable deployments with 99.9% uptime across 30+ production servers.",
+  },
+  {
     icon: Globe,
     title: "Website Design & Development",
     description:
       "Custom, responsive websites built to attract customers and grow your business.",
+  },
+  {
+    icon: Code,
+    title: "Custom Software Development",
+    description:
+      "Custom web apps, APIs and automation tailored to your business — built with modern stacks and delivered end to end.",
+  },
+  {
+    icon: Database,
+    title: "ERP Systems for Business",
+    description:
+      "ERP systems that run your business in one place — sales, inventory, finance and HR workflows, including ERPNext/Frappe, tailored to how your team works.",
   },
   {
     icon: ShoppingCart,
@@ -65,37 +84,31 @@ export const services: Service[] = [
       "Sell online with a professional store — Shopify, WooCommerce, or custom-built.",
   },
   {
-    icon: Cloud,
-    title: "Cloud Hosting & Deployment",
+    icon: ShoppingCart,
+    title: "Shopify Store Management",
     description:
-      "Fast, secure hosting that keeps your site online 24/7.",
+      "My team runs your Shopify store day to day — products, orders, apps, theme updates and store optimisation, so you don't have to.",
   },
   {
-    icon: Search,
-    title: "SEO & Online Presence",
+    icon: Megaphone,
+    title: "Social Media & Ads Management",
     description:
-      "Get found on Google. I optimize your site so customers can find you.",
+      "My team manages your social media and runs your ad campaigns — Meta and Google ads that bring in customers and grow sales.",
   },
   {
     icon: Wrench,
     title: "Maintenance & Support",
     description:
-      "Ongoing updates, security patches, and support so you can focus on your business.",
-  },
-  {
-    icon: Code,
-    title: "Custom Software Solutions",
-    description:
-      "Custom web apps and automation tailored to your unique business needs.",
+      "Ongoing updates, security patches, monitoring and support so you can focus on your business.",
   },
 ];
 
 // ─── About ──────────────────────────────────────────────────
 export const about = {
-  bio: `Hi, I'm Arslan — a web developer and cloud engineer with 4+ years of experience helping businesses go digital. I've worked with startups, local shops, and growing companies to build websites, online stores, and custom software that actually delivers results. I don't speak in tech jargon — I focus on understanding your goals and building solutions that help you reach more customers and grow your revenue.`,
+  bio: `Hi, I'm Arslan — a DevOps & cloud engineer and full-stack developer with 5+ years of experience: 3 years in DevOps and cloud infrastructure, and 2 years building software. As a Senior DevOps Engineer I run cloud infrastructure and CI/CD for 11 microservices across 30+ production servers at 99.9% uptime, and as a developer I've built websites, online stores, custom software and ERP systems for startups, local shops and growing companies. I also lead a team that manages Shopify stores, social media and advertising for clients, so the day-to-day running of your store and marketing is covered too. I don't speak in tech jargon — I focus on understanding your goals and building solutions that help you reach more customers and grow your revenue.`,
   stats: [
     { value: "50+", label: "Projects Delivered" },
-    { value: "4+", label: "Years Experience" },
+    { value: "5+", label: "Years Experience" },
     { value: "30+", label: "Happy Clients" },
   ],
 };

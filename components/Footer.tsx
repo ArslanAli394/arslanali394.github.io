@@ -28,8 +28,9 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <div className="text-xl font-bold">{siteConfig.name}</div>
             <p className="mt-3 text-sm text-gray-400 max-w-sm leading-relaxed">
-              Helping businesses build and grow their online presence with
-              professional websites, e-commerce stores, and cloud solutions.
+              Helping businesses build and grow with DevOps & cloud
+              infrastructure, professional websites, custom software and ERP
+              systems.
             </p>
           </div>
 

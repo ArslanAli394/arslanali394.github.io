@@ -148,12 +148,19 @@ export default function Contact() {
                   className="w-full rounded-xl border border-border bg-muted-light px-4 py-3 text-sm outline-none focus:border-primary focus:ring-1 focus:ring-primary transition"
                 >
                   <option value="">Select a project type</option>
+                  <option value="devops">
+                    DevOps & Cloud Infrastructure
+                  </option>
                   <option value="website">Website Design & Development</option>
+                  <option value="software">Custom Software Development</option>
+                  <option value="erp">ERP System for Business</option>
                   <option value="ecommerce">E-Commerce Store</option>
+                  <option value="shopify">Shopify Store Management</option>
+                  <option value="marketing">
+                    Social Media & Ads Management
+                  </option>
                   <option value="hosting">Cloud Hosting & Deployment</option>
-                  <option value="seo">SEO & Online Presence</option>
                   <option value="maintenance">Maintenance & Support</option>
-                  <option value="custom">Custom Software</option>
                   <option value="other">Other</option>
                 </select>
                 {errors.projectType && (

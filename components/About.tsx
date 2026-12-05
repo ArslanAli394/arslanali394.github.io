@@ -21,7 +21,9 @@ export default function About() {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-foreground">Arslan Ali</h3>
-                <p className="text-muted">Web Developer & Cloud Engineer</p>
+                <p className="text-muted">
+                  DevOps & Cloud Engineer | Full-Stack Developer
+                </p>
               </div>
             </div>
 
@@ -55,19 +57,27 @@ export default function About() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               {[
+                "AWS",
+                "Azure",
+                "Terraform",
+                "Docker",
+                "ECS",
+                "CI/CD",
+                "GitHub Actions",
+                "Azure DevOps",
+                "Prometheus",
+                "Grafana",
+                "Ansible",
+                "ELK",
                 "Next.js",
                 "React",
                 "TypeScript",
                 "Node.js",
-                "AWS",
-                "CI/CD",
-                "Docker",
-                "Azure DevOps",
                 "Git",
                 "Python",
                 "SQL",
                 "MongoDB",
-                "Automation Scripts",
+                "ERPNext",
                 "Tailwind CSS",
               ].map((tech) => (
                 <span
